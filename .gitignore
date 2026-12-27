@@ -1,0 +1,18 @@
+
+# VS Code settings
+.vscode/
+
+# Compiled binaries
+bin/
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+Thumbs.db
